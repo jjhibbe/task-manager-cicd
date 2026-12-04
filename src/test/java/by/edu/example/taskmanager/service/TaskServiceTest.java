@@ -133,10 +133,4 @@ class TaskServiceTest {
         assertThrows(TaskNotFoundException.class, () -> service.findById(created.id()));
     }
 
-    @Test
-    void intentionalFailureForCi() {
-        org.junit.jupiter.api.Assertions.assertEquals(
-                1, 2, "Intentional failure for CI demonstration"
-        );
-    }
 }
