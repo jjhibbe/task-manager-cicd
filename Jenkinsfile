@@ -1,5 +1,9 @@
 pipeline {
     agent { label 'windows-java21-agent' }
+    tools {
+        jdk 'jdk21'
+        maven 'maven3'
+    }
     options {
         timestamps()
         disableConcurrentBuilds()
